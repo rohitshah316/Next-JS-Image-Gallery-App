@@ -1,0 +1,32 @@
+export const galleryData=[
+    {
+        id:1,
+        title:"Sunset",
+        src:"/images/nature1.jpg"
+    },
+    {
+        id:2,
+        title:"Mountain",
+        src:"/images/nature2.jpg"
+    },
+    {
+        id:3,
+        title:"Beach",
+        src:"/images/nature3.jpg"
+    },
+    {
+        id:4,
+        title:"Himalayan",
+        src:"/images/nature4.jpg"
+    },
+    {
+        id:5,
+        title:"Tall Mountain",
+        src:"/images/nature5.jpg"
+    },
+    {
+        id:6,
+        title:"Hill",
+        src:"/images/nature6.jpg"
+    },
+]
